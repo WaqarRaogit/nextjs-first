@@ -13,7 +13,7 @@ async function dbConnect(): Promise<void> {
     }
 
     try {
-        const db = await mongoose.connect(process.env.MONGODB_URI || "", {});
+        const db = await mongoose.connect(process.env.MONGO_URI || "", {});
 
         console.log("console log db to understand more: ", db);
 
